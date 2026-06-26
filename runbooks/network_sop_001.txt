@@ -1,0 +1,14 @@
+INCIDENT RUNBOOK: High Bandwidth & BGP Flapping
+AUTHOR: NOC Engineering Team
+LAST UPDATED: 2026-06-20
+
+TOPOLOGY CONTEXT:
+The primary SD-WAN hub is connected to the MPLS underlay via Router-A (IP: 10.0.0.1). Branch sites connect via IPsec tunnels.
+
+KNOWN ISSUE 1: DDoS or Traffic Spikes
+If traffic exceeds 100 Gbps suddenly, it is highly likely a DDoS attack or an unauthorized data backup.
+Required Action: Immediately initiate traffic blackholing on the edge routers and throttle non-essential ports. Verify NetFlow logs to identify the source IP.
+
+KNOWN ISSUE 2: BGP Route Flapping
+If the predictive model shows latency drift combined with traffic drops, check OSPF and BGP adjacencies. A flapping BGP route will cause cascading downstream path reroutes.
+Required Action: Check interface utilization on Router-A. If saturated, apply QoS policing and restart the BGP process on the affected branch router.
