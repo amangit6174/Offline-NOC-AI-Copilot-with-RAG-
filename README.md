@@ -25,3 +25,15 @@ The **Air-Gapped Predictive NOC Copilot** is a highly secure, 100% offline autom
   ```bash
   ollama pull llama3
   ollama pull nomic-embed-text
+
+
+---
+
+# 👥 Contributors
+
+- **Aman Verma**
+- **Amritesh Kumar**
+- **Arpit Soni**
+
+**B.Tech, Mining Engineering**  
+**Indian Institute of Technology (BHU), Varanasi**
